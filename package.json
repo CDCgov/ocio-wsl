@@ -1,6 +1,6 @@
 {
   "name": "cdc-wsl-build",
-  "version": "2.9.3",
+  "version": "2.9.4",
   "description": "Version marker for the WSL image releases; bumped by .github/workflows/bump.yml",
   "license": "MIT"
 }
