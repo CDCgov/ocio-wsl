@@ -1,23 +1,23 @@
 [tools]
-"awscli" = "2.42.5"
+"awscli" = "2.43.3"
 "asdf:boris-ning-usds/asdf-azure-cli" = { version = "2.94.1", depends = ["python"] }
 "black" = "26.10.1"
-"codex" = "0.172.0"
+"codex" = "0.174.0"
 "github:clever/csvlint" = "0.3.0"
 "jactionlint" = "2.7.0"
 "kubectl" = "1.37.3"
-"nodejs" = "26.13.1"
+"nodejs" = "26.14.0"
 "pipx" = "1.19.2"
-"pipx:checkov" = "3.4.11"
-"pipx:semgrep" = "1.187.0"
+"pipx:checkov" = "3.4.14"
+"pipx:semgrep" = "1.188.0"
 "poetry" = "2.5.2"
 "pre-commit" = "4.7.0"
 "python" = "3.15.2"
 "ripgrep" = "16.0.0"
 "ruff" = "0.17.6"
 "rust" = "1.100.1"
-"shellcheck" = "0.11.0"
-"uv" = "0.13.10"
+"shellcheck" = "0.12.0"
+"uv" = "0.13.13"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node", "python"]
